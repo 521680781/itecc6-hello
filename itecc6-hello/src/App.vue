@@ -17,7 +17,7 @@ import Helloword from './components/HelloWorld.vue'
   color:#2c3e50;
 }
 h1{
-  color:#42b983;
+  color:#8026c5;
 }
   </style>
 
